@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Breathe: AI Air Quality Forecaster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      /* Custom scrollbar for a more modern look */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0d1b2a;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #415a77;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #778da9;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              'brand-bg': '#1e293b', // Dark blue-gray background
+              'brand-surface': '#293548', // Slightly lighter for cards
+              'brand-primary': '#38bdf8', // Light blue for accents
+              'brand-secondary': '#64748b', // Muted gray for text
+              'brand-text': '#e2e8f0', // Primary text color (off-white)
+              'brand-border': '#334155',
+              'aqi-good': '#22c55e',
+              'aqi-moderate': '#facc15',
+              'aqi-unhealthy-sensitive': '#f97316',
+              'aqi-unhealthy': '#ef4444',
+              'aqi-very-unhealthy': '#a855f7',
+              'aqi-hazardous': '#7f1d1d',
+            },
+            backgroundImage: {
+               'map-texture': "url('https://www.transparenttextures.com/patterns/dark-matter.png')",
+            }
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.3",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.22.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-brand-bg text-brand-text">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+/* Minimal index.css to satisfy Vite build and provide base styles */
+:root {
+  --font-sans: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* small utility used by components when tailwind is not active during SSR/build transforms */
+.bg-brand-bg { background-color: #1e293b !important; }
+.text-brand-text { color: #e2e8f0 !important; }

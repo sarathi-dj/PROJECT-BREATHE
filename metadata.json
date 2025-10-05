@@ -1,0 +1,7 @@
+{
+  "name": "Breathe: AI Air Quality Forecaster",
+  "description": "An intelligent web application named Breathe that integrates NASA TEMPO satellite data, ground-based sensors, and weather information to provide real-time, localized air quality forecasts and health alerts, powered by Google's Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
